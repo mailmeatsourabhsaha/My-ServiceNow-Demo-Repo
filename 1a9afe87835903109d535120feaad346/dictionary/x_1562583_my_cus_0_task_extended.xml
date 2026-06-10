@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="146c7a4b835903109d535120feaad31a" extends="task" label="Task Extended" max_length="40" name="x_1562583_my_cus_0_task_extended" type="collection"/>
+</database>
